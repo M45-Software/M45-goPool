@@ -1,10 +1,10 @@
 module goPool
 
-go 1.26.11
+go 1.26.12
 
 require (
 	github.com/Backblaze/blazer v0.11.0
-	github.com/btcsuite/btcd v0.27.0
+	github.com/btcsuite/btcd v0.28.0
 	github.com/btcsuite/btcd/address/v2 v2.0.1
 	github.com/btcsuite/btcd/btcec/v2 v2.5.1
 	github.com/btcsuite/btcd/btcutil/v2 v2.0.3
@@ -14,7 +14,7 @@ require (
 	github.com/btcsuite/btcd/wire/v2 v2.0.2
 	github.com/bwmarrin/discordgo v0.29.0
 	github.com/bytedance/sonic v1.16.0
-	github.com/clerk/clerk-sdk-go/v2 v2.11.1
+	github.com/clerk/clerk-sdk-go/v2 v2.12.0
 	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/hako/durafmt v0.0.0-20210608085754-5c1018a4e16b
 	github.com/martinhoefling/goxkcdpwgen v0.1.1
@@ -45,8 +45,7 @@ require (
 	github.com/syndtr/goleveldb v1.0.1-0.20220721030215-126854af5e6d // indirect
 	github.com/twitchyliquid64/golang-asm v0.15.1 // indirect
 	golang.org/x/arch v0.25.0 // indirect
-	golang.org/x/crypto v0.58.0 // indirect
-	golang.org/x/net v0.62.0 // indirect
+	golang.org/x/crypto v0.62.0 // indirect
 	modernc.org/libc v1.80.1 // indirect
 	modernc.org/mathutil v1.7.1 // indirect
 	modernc.org/memory v1.12.1 // indirect
